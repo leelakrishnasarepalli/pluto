@@ -2,6 +2,10 @@
 
 `pluto` is a Typer-based CLI with assistant-style output, system inspection commands, file tools, workflows, and markdown-based memory stores.
 
+https://youtu.be/kiHaWj214pk
+
+[![Plulto CLI Demo](https://github.com/user-attachments/assets/7be14bb6-d962-48f5-953d-2f5ebd21d9dd)](https://www.youtube.com/watch?v=kiHaWj214pk)
+
 ## Features
 
 * `pluto cpu` returns CPU usage
