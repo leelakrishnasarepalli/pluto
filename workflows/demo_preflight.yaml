@@ -1,0 +1,9 @@
+name: demo_preflight
+description: Fast sanity checks for Pluto availability and command surface.
+steps:
+  - command: stats.yesterday
+    args: {}
+  - command: urls.list
+    args: {}
+  - command: network.wifi.list
+    args: {}

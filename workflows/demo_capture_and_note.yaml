@@ -1,0 +1,13 @@
+name: demo_capture_and_note
+description: Review screenshot options and generate dry-run automation plans for capture and note flows.
+steps:
+  - command: screenshot.options
+    args: {}
+  - command: ask
+    args:
+      query: take screenshot in full mode
+      dry_run: true
+  - command: ask
+    args:
+      query: add note "Pluto Demo Capture" "Captured and logged via Pluto workflow"
+      dry_run: true

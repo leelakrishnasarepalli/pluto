@@ -1,0 +1,17 @@
+name: demo_focus_cycle
+description: Simulate a focus-cycle automation flow using planning and system visibility commands.
+steps:
+  - command: ask
+    args:
+      query: open the calendar app
+      dry_run: true
+  - command: ask
+    args:
+      query: open app Notes
+      dry_run: true
+  - command: screenshot.options
+    args: {}
+  - command: ask
+    args:
+      query: close app Calendar
+      dry_run: true

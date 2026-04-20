@@ -1,0 +1,17 @@
+name: demo_storage_triage
+description: Analyze Downloads storage usage and find likely large installer artifacts.
+steps:
+  - command: storage.breakdown
+    args:
+      path: ~/Downloads
+      depth: 2
+  - command: storage.largest-files
+    args:
+      path: ~/Downloads
+      limit: 10
+  - command: files.search
+    args:
+      query: ".dmg"
+      root: ~/Downloads
+      limit: 5
+      kind: file

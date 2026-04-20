@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+src/pluto.egg-info/
+data/memory.md
+data/aliases.md

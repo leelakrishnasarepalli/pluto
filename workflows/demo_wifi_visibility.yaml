@@ -1,0 +1,9 @@
+name: demo_wifi_visibility
+description: Inspect Wi-Fi connection, nearby networks, and diagnostics without mutating network state.
+steps:
+  - command: network.wifi.status
+    args: {}
+  - command: network.wifi.list
+    args: {}
+  - command: network.wifi.diagnose
+    args: {}

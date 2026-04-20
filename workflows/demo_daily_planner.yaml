@@ -1,0 +1,15 @@
+name: demo_daily_planner
+description: Build a daily planning automation plan in dry-run mode without creating live PIM entries.
+steps:
+  - command: ask
+    args:
+      query: add to calendar "Demo Sync" "tomorrow 10am"
+      dry_run: true
+  - command: ask
+    args:
+      query: remind me to "Send demo follow-up" "tomorrow 5pm"
+      dry_run: true
+  - command: ask
+    args:
+      query: wake me tomorrow 7am
+      dry_run: true

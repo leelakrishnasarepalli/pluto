@@ -1,0 +1,9 @@
+name: demo_browser_jump
+description: Show URL alias inventory and prepare a browser-open plan without launching GUI apps.
+steps:
+  - command: urls.list
+    args: {}
+  - command: urls.list
+    args:
+      query: open chrome with alias docs
+      dry_run: true

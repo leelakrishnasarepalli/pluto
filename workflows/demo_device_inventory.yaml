@@ -1,0 +1,11 @@
+name: demo_device_inventory
+description: Inventory connected hardware across USB and Bluetooth.
+steps:
+  - command: devices.connected
+    args: {}
+  - command: devices.bluetooth
+    args: {}
+  - command: devices.bluetooth-connected
+    args: {}
+  - command: devices.usb
+    args: {}

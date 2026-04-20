@@ -1,0 +1,12 @@
+name: meeting_concierge
+description: Summarize today's calendar and open Zoom five minutes before the next meeting.
+steps:
+  - command: pim.calendar-agenda
+    args:
+      window: today
+      limit: 25
+  - command: pim.meeting-guard
+    args:
+      lead_minutes: 5
+      app_name: zoom.us
+      max_wait_minutes: 720

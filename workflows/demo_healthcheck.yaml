@@ -1,0 +1,16 @@
+name: demo_healthcheck
+description: Collect quick system health and recent command activity.
+steps:
+  - command: cpu
+    args: {}
+  - command: memory
+    args: {}
+  - command: disk
+    args: {}
+  - command: processes
+    args:
+      limit: 8
+      include_command_line: false
+  - command: history
+    args:
+      limit: 5

@@ -1,0 +1,11 @@
+name: demo_activity_retro
+description: Review recent activity trends and mine preference patterns.
+steps:
+  - command: stats.yesterday
+    args: {}
+  - command: stats.week
+    args: {}
+  - command: insights
+    args: {}
+  - command: prefs.analyze
+    args: {}
